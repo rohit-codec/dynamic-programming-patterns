@@ -1,13 +1,4 @@
-# LeetCode 746 — Min Cost Climbing Stairs
-
-| Property | Details |
-|---|---|
-| Difficulty | Easy |
-| Pattern | 1D DP |
-| DP Type | Minimization DP |
-| Approach | Memoization, Tabulation, Space Optimization |
-| Time Complexity | O(n) |
-| Optimal Space | O(1) |
+# [LeetCode 746 — Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/description/)
 
 ## 1. Problem Definition
 
@@ -342,6 +333,15 @@ int curr = cost[i] + min(prev1, prev2);
 prev2 = prev1;
 prev1 = curr;
 ```
+
+| Property | Details |
+|---|---|
+| Difficulty | Easy |
+| Pattern | 1D DP |
+| DP Type | Minimization DP |
+| Approach | Memoization, Tabulation, Space Optimization |
+| Time Complexity | O(n) |
+| Optimal Space | O(1) |
 
 ### Important Trick
 
